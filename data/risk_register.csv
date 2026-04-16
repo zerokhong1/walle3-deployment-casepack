@@ -1,0 +1,11 @@
+risk_id,category,description,likelihood_1to5,impact_1to5,risk_score,risk_level,mitigation,contingency,owner,status
+R-01,Technical,VLM misidentifies object due to poor lighting,3,3,9,Yellow,Install LED supplements - test at 3 light levels,Fallback to YOLOv8 detection,Systems Engineer,Open
+R-02,Safety,Robot collides with person or goods,2,5,10,Yellow,50Hz safety loop + 0.5m/s speed limit + physical e-stop,Stop all operations - investigate root cause,Safety Officer,Open
+R-03,Technical,GPU overheating causes inference throttling,3,3,9,Yellow,Monitor GPU temperature - alert at >80C,Reduce inference frequency temporarily,Systems Engineer,Open
+R-04,Operations,Robot stuck in unforeseen situation,3,2,6,Yellow,Anti-stuck recovery logic - timeout + 3 retries,Operator manual intervention,Operator,Open
+R-05,Technical,WiFi disconnection during operation,2,4,8,Yellow,Watchdog timer + auto-reconnect + LAN backup,Robot safe stop - wait for reconnect,Systems Engineer,Open
+R-06,Business,Staff resistance due to job displacement fear,3,3,9,Yellow,Change management - communicate robot assists not replaces,Adjust scope after feedback,Warehouse Manager,Open
+R-07,Legal/Privacy,Camera footage violates employee privacy,2,4,8,Yellow,No image storage >24h - notify employees - inference-only buffer,Review storage policy,IT / Legal,Open
+R-08,Hardware,Battery depletes mid-shift,4,2,8,Yellow,Battery monitor - alert at <20% - backup charging station,Stop task - return to dock automatically,Operator,Open
+R-09,Technical,VLM model becomes outdated for new requirements,2,2,4,Green,Model weight swap mechanism without rebuild,Fine-tune on internal warehouse data,AI Engineer,Open
+R-10,Project,Pilot exceeds 60-day timeline,3,2,6,Yellow,Strict sprint planning - 1 sprint buffer,Adjust Phase 1 scope - defer Phase 2,PM,Open

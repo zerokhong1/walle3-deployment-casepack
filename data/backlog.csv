@@ -1,0 +1,17 @@
+story_id,epic,title,persona,user_story,story_points,priority,acceptance_criteria,sprint,status
+US-01,EPIC-01,Vietnamese natural language command,P1 Operator,As an operator I want to command in Vietnamese so the robot finds the object without special syntax,5,Must,Robot parses correct target >=85% of test commands,Sprint 1,To Do
+US-02,EPIC-01,English natural language command,P1 Operator,As an operator I want to command in English so I can switch languages when needed,2,Must,Robot receives English commands correctly >=85%,Sprint 1,To Do
+US-03,EPIC-01,Feedback on unclear command,P1 Operator,As an operator I want immediate feedback when robot does not understand so I can re-issue quickly,3,Must,System returns feedback within 3 seconds on unclear command,Sprint 1,To Do
+US-04,EPIC-01,Cancel running task,P1 Operator,As an operator I want to cancel a running task with one command for emergency handling,2,Must,Stop command cancels task within 1 second,Sprint 1,To Do
+US-05,EPIC-02,Obstacle detection stop,P4 Safety,As safety staff I want robot to stop automatically when obstacle < 18cm to avoid collision,8,Must,0 collision in 200 tests - stop at <= 18cm,Sprint 2,To Do
+US-06,EPIC-02,Anti-stuck recovery,P1 Operator,As an operator I want robot to self-recover when stuck without manual intervention each time,5,Should,Recovery success >=70% for light stuck scenarios,Sprint 3,To Do
+US-07,EPIC-02,Physical e-stop button,P4 Safety,As safety staff I want a physical e-stop button to shut down robot immediately if needed,3,Must,E-stop stops all motors within 200ms,Sprint 2,To Do
+US-08,EPIC-02,Safe speed limit,P1 Operator,As an operator I want robot to move at safe speed (<=0.5m/s) so it is safe around people,3,Must,Measured speed never exceeds 0.5m/s in any test,Sprint 2,To Do
+US-09,EPIC-03,Per-shift task completion report,P2 Manager,As warehouse manager I want to see completed vs failed tasks per shift to evaluate robot performance,5,Should,Dashboard or CSV report exportable after each shift,Sprint 3,To Do
+US-10,EPIC-03,Average task time report,P2 Manager,As warehouse manager I want to see average task time to compare with manual baseline,3,Should,Report includes avg task time by day and shift,Sprint 3,To Do
+US-11,EPIC-03,Detailed system log,P3 Engineer,As a systems engineer I want detailed log of each task including state transitions for fast debugging,5,Must,Log has timestamp state event error for each task,Sprint 2,To Do
+US-12,EPIC-03,Offline alert,P2 Manager,As warehouse manager I want an alert when robot offline > 5 minutes for timely response,3,Could,Alert email/Slack when heartbeat lost > 5 minutes,Sprint 4,To Do
+US-13,EPIC-04,One-script system startup,P3 Engineer,As a systems engineer I want to start the whole system with one script to reduce setup time,3,Must,run_walle.sh starts fully in <= 3 minutes,Sprint 1,To Do
+US-14,EPIC-04,Operator training in 30 minutes,P1 Operator,As an operator I want to be trained in <=30 minutes for quick deployment,2,Must,SOP 1-page + 10 sample commands = sufficient competency,Sprint 1,To Do
+US-15,EPIC-04,Update model without rebuild,P3 Engineer,As a systems engineer I want to update VLM model without rebuilding Docker to minimize downtime,5,Should,Swap model weight file + restart node = done,Sprint 3,To Do
+US-16,EPIC-04,RViz2 visualization,P3 Engineer,As a systems engineer I want to see RViz2 visualization while robot runs for visual navigation debug,2,Should,RViz2 shows LiDAR scan camera feed and robot pose realtime,Sprint 3,To Do

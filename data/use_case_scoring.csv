@@ -1,0 +1,7 @@
+use_case_id,use_case_name,C1_business_value_x025,C2_technical_feasibility_x025,C3_system_readiness_x020,C4_low_deployment_risk_x015,C5_payback_speed_x015,total_score,priority_rank,selected_phase
+UC-01,Tìm kiếm và tiếp cận đối tượng trong staging zone,1.25,1.25,1.00,0.60,0.60,4.70,1,Phase 1
+UC-02,Hộ tống nhân viên theo tuyến cố định,0.75,1.00,0.60,0.60,0.45,3.40,2,Phase 4+
+UC-03,Kiểm kê hàng hóa tự động (inventory audit),1.00,0.75,0.40,0.45,0.45,3.05,3,Phase 2
+UC-04,Phân phối nội bộ (intra-facility delivery),1.00,0.75,0.40,0.30,0.45,2.90,4,Phase 3
+UC-05,Giám sát an toàn và phát hiện bất thường,0.75,0.75,0.40,0.45,0.30,2.65,5,Phase 4+
+UC-06,Hướng dẫn khách tham quan khu vực sản xuất,0.50,1.00,0.40,0.45,0.30,2.65,6,Dropped

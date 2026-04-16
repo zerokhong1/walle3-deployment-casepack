@@ -1,0 +1,16 @@
+req_id,req_type,req_name,business_objective,user_story,kpi,verification_method,status
+FR-01,Functional,Nhận lệnh ngôn ngữ tự nhiên,BO-01 / BO-03,US-01 / US-02 / US-03 / US-04,Object recognition rate >= 85%,Integration test 100 sample commands,To verify
+FR-02,Functional,Nhận dạng đối tượng bằng VLM,BO-01 / BO-02,US-01 / US-02,Recognition accuracy >= 80% in warehouse lighting,Benchmark 150 scenes x 3 lighting conditions,To verify
+FR-03,Functional,Điều hướng tránh chướng ngại vật,BO-04,US-05 / US-06 / US-08,0 collision / 500 tasks,Safety test with 10 obstacle types,To verify
+FR-04,Functional,State machine 6 trạng thái,BO-01,US-01 through US-08,Task completion rate >= 80%,End-to-end test 500 tasks,To verify
+FR-05,Functional,Báo cáo trạng thái và log,BO-02 / BO-05,US-09 / US-10 / US-11,100% tasks have log entry,Audit CSV export after 100 tasks,To verify
+FR-06,Functional,Anti-stuck recovery,BO-01,US-06,Recovery success >= 70% for light stuck,30 stuck scenario tests,To verify
+NFR-01a,Non-Functional,VLM inference latency,BO-01,US-03,P95 inference <= 8s,Measure 100 inference calls P95,To verify
+NFR-01b,Non-Functional,Safety loop frequency,BO-04,US-05,Safety loop >= 50 Hz,ros2 topic hz /safety_status,To verify
+NFR-01c,Non-Functional,Average task time,BO-01,US-01 / US-02,Avg task time <= 120s,Log timestamp IDLE to COMPLETED,To verify
+NFR-02a,Non-Functional,System uptime,BO-05,US-13,Uptime >= 90% per 8h shift,Monitor 10 x 8h shifts,To verify
+NFR-02b,Non-Functional,Task completion rate,BO-01,US-01 through US-06,>= 80% completion rate,Log COMPLETED vs FAILED 500 tasks,To verify
+NFR-03a,Non-Functional,Emergency stop distance,BO-04,US-05,Min stop distance >= 15cm,Measure 30 static obstacle stops,To verify
+NFR-03c,Non-Functional,E-stop hardware response,BO-04,US-07,E-stop response <= 200ms,Press e-stop 20 times measure motor stop,To verify
+NFR-04a,Non-Functional,Operator onboarding time,BO-05,US-14,Onboarding <= 30 minutes,Time 3 new operators,To verify
+NFR-04b,Non-Functional,Cold start time,BO-05,US-13,Cold start <= 3 minutes,Time run_walle.sh x5,To verify
